@@ -1,0 +1,9 @@
+print("=== CALCULADORA DE SUEÑO Y ESTUDIO - 6TO GRADO ===")
+print()
+
+# DATOS recomendados para 6to grado (11-12 años)
+sueno_ok = 9        # hora de de sueño recomendadas
+hrs_recom =2.5      # horas  de estudio recomendadas al dias 
+
+ nombre = input("¿Cual es tu nombre? ")
+ print(f"/n¡Hola")
